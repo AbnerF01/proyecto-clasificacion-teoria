@@ -4,8 +4,7 @@ Este proyecto implementa una Red Neuronal Artificial (Perceptrón Multicapa) uti
 
 ## Requisitos Previos
 
-- Python 3.11, 3.12 o 3.13. 
-  > **Nota Importante:** TensorFlow actualmente no es compatible con versiones de Python demasiado recientes (como Python 3.14+). Si tienes varias versiones instaladas, asegúrate de utilizar una versión soportada (ej. 3.13).
+- Python 3.11, 3.12 o 3.13.
 - Recomendable usar un entorno virtual.
 
 ## Instalación y Despliegue Rápido
